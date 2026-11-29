@@ -19,6 +19,7 @@
           ./w7
           ./w9
           ./w10
+          ./w11
         ];
 
         mostRecentWorkshop = let
